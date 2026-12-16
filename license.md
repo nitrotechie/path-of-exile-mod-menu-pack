@@ -147,4 +147,4 @@ whole thing is rebuilt each patch anyway, that difference is small.
 
 ---
 
-*path-of-exile-mod-menu-pack · Updated 2026-12-15 · Shared under the MIT License*
+*path-of-exile-mod-menu-pack · Updated 2026-12-16 · Shared under the MIT License*
